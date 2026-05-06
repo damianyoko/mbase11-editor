@@ -1,0 +1,10 @@
+{
+  "name": "mbase11-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ad-hoc MIDI testing tools for MBase11 Editor development",
+  "dependencies": {
+    "jzz": "^1.8.0"
+  }
+}
